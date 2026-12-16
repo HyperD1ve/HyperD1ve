@@ -18,19 +18,19 @@ Here are some ideas to get you started:
 <!--START_SECTION:waka-->
 
 ```txt
-From: 18 November 2025 - To: 13 December 2026
+From: 18 November 2025 - To: 14 December 2026
 
-Total Time: 304 hrs
+Total Time: 304 hrs 9 mins
 
-C                  44 hrs 49 mins  >>>>---------------------   14.45 %
-Python             41 hrs 43 mins  >>>----------------------   13.45 %
-C++                41 hrs 36 mins  >>>----------------------   13.41 %
-Haskell            39 hrs 3 mins   >>>----------------------   12.59 %
-Text               33 hrs 22 mins  >>>----------------------   10.76 %
+C                  44 hrs 49 mins  >>>>---------------------   14.44 %
+C++                41 hrs 46 mins  >>>----------------------   13.46 %
+Python             41 hrs 43 mins  >>>----------------------   13.44 %
+Haskell            39 hrs 3 mins   >>>----------------------   12.58 %
+Text               33 hrs 22 mins  >>>----------------------   10.75 %
 Markdown           29 hrs 16 mins  >>-----------------------   09.43 %
 TypeScript         16 hrs 47 mins  >------------------------   05.41 %
 JavaScript         12 hrs 15 mins  >------------------------   03.95 %
-Literate Haskell   11 hrs 18 mins  >------------------------   03.65 %
+Literate Haskell   11 hrs 18 mins  >------------------------   03.64 %
 Other              6 hrs 15 mins   >------------------------   02.02 %
 ```
 
